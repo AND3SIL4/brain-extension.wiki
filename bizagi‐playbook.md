@@ -1,6 +1,6 @@
 # Guía Maestra para crear el mejor Modelado BPMN en Bizagi Modeler
 
-> Biblioteca estratégica de conocimiento para diseño de procesos BPMN orientados a automatización, RPA, arquitectura empresarial y diferentes propósitos.
+> Mental Framework for Process Modeling: Biblioteca estratégica de conocimiento para diseño de procesos BPMN orientados a automatización, RPA, arquitectura empresarial y diferentes propósitos.
 
 ---
 
