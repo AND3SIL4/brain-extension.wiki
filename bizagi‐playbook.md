@@ -369,3 +369,15 @@ Es:
 - Reducir ambigüedad
 
 ---
+
+### Sistema de reintentos
+![system-rety-example](https://github.com/user-attachments/assets/986094a2-c55d-4c3e-acf1-c1df4e8f5a0b)
+
+### Estructura de looping
+![looping-structure-example](https://github.com/user-attachments/assets/37800941-5da0-4d6a-b1cb-86b485f2e586)
+
+### Uso de las entidades
+![elements-example](https://github.com/user-attachments/assets/cba4446b-732c-4f6a-b38b-44b944a7bebc)
+
+### Ejemplo de descripción en un flujo
+![entire-flow-example](https://github.com/user-attachments/assets/e62ed774-3630-46ef-9a2b-511ea92210ae)
