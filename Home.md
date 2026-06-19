@@ -1,4 +1,14 @@
-### PROMPTS GENERATIVE LLMS
+# Personal Brain Extension to Manage All Needed Resources
+
+This page serves as a central hub for tracking all pending tasks and to-dos. Here you will find a comprehensive overview of your personal responsibilities, deadlines, and ongoing projects, helping you stay organized and focused on your priorities.
+
+- [ ]  Correos electrónicos (priorizar urgentes/importantes).
+- [ ]  Diligenciar tiempos de Click-Up y Formulario de ocupación.
+- [ ]  Mensajes en herramientas como Teams, Slack, etc. Consolidación de actas de reuniones.
+- [ ]  Revisar reuniones programadas y realizar actas según sea necesario.
+- [ ]  Revisar backlog / lista de pendientes: [Keralty](https://app.notion.com/p/Keralty-21cf64ecdc5680a388b8c16d0ec4145f?pvs=21)
+
+# PROMPTS GENERATIVE LLMS
 
 ```txt
 **1. Rol / Persona:** "Actúa como un experto en nutrición".
