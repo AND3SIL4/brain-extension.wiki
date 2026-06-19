@@ -1,4 +1,4 @@
-# Personal Brain Extension to Manage All Needed Resources
+# Personal Brain Extension to Manage All Useful Resources
 
 This page serves as a central hub for tracking all pending tasks and to-dos. Here you will find a comprehensive overview of your personal responsibilities, deadlines, and ongoing projects, helping you stay organized and focused on your priorities.
 
@@ -8,20 +8,11 @@ This page serves as a central hub for tracking all pending tasks and to-dos. Her
 - [ ]  Revisar reuniones programadas y realizar actas según sea necesario.
 - [ ]  Revisar backlog / lista de pendientes: [Keralty](https://app.notion.com/p/Keralty-21cf64ecdc5680a388b8c16d0ec4145f?pvs=21)
 
-### Flujo de documentación
-
-1. Documento de requerimientos.
-2. Documento de diseño técnico (TDD) = Ficha técnica de arquitectura.
-3. Documento plan de trabajo. (puede ir antes o después del diseño). (sin fechas).
-
 ---
 
-- [ ]  Ruta de certificación APA (matriz de links and documentos): net applications capacitaciones
-- [ ]  Cursos de compensar (mediados de noviembre): HERRAMIENTAS DE TRANSFORMACION DIGITAL E INNOVACION
+<details>
+  <summary>Step-by-step to deploy any project to production</summary>
 
----
-
-- Step-by-step to deploy the uams project to production
     1. Configurar navegador en caso de no tener la configuración recomendada
         1. No traducir las paginas
         2. No guardar contraseñas
@@ -51,16 +42,14 @@ This page serves as a central hub for tracking all pending tasks and to-dos. Her
         5. REGEXPackage-1.0.0-20201118-170243
         6. Utils-1.0.4-20200329-180246
 
-# PROMPTS GENERATIVE LLMS
+</details>    
+
+## Prompt structure to any LLM model
 
 ```txt
-**1. Rol / Persona:** "Actúa como un experto en nutrición".
-
-**2. Contexto:** "Necesito un correo para mi equipo de ventas sobre un nuevo producto".
-
-**3. Tarea / Instrucción:** "Escribe un borrador de correo electrónico" o "Genera una lista de 5 ideas".
-
-**4. Formato y estilo:** "En un tono amigable y conciso", "En forma de tabla con tres columnas", "Con un máximo de 100 palabras".
-
-**5. Restricciones y criterios adicionales:** "No utilices jerga técnica", "Incluye dos ejemplos de casos de uso", "Omite cualquier información sobre el precio".
+Rol / Persona: "Actúa como un experto en nutrición".
+Contexto: "Necesito un correo para mi equipo de ventas sobre un nuevo producto".
+3. Tarea / Instrucción: "Escribe un borrador de correo electrónico" o "Genera una lista de 5 ideas".
+4. Formato y estilo: "En un tono amigable y conciso", "En forma de tabla con tres columnas", "Con un máximo de 100 palabras".
+5. Restricciones y criterios adicionales: "No utilices jerga técnica", "Incluye dos ejemplos de casos de uso", "Omite cualquier información sobre el precio".
 ```
