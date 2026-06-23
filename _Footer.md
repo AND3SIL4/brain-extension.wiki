@@ -1,13 +1,5 @@
-Made By AND3SIL4 
+Made By _@AND3SIL4_
 
-Cifrado cesar ROT3
+Cifrado cesar ROT3: `@DQG3VLO4`
 
-```txt
-Dqguhv Iholsh Vloyd - @DQG3VLO4
-```
-
-Codificación base64 
-
-```txt
-RHFndWh2IElob2 xzaCBWbG
-```
+Codificación base64: `QERRRzNWTE80`
