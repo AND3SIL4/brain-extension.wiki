@@ -135,7 +135,7 @@ Incluye:
 
 # FORMATO DE SALIDA
 
-Entregar únicamente el documento final en formato Markdown.
+Entregar únicamente el documento final usando un archivo Markdown.
 
 # INSTRUCCIONES A TENER EN CUENTA
 
