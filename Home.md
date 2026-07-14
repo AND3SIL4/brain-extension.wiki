@@ -8,6 +8,17 @@ This page serves as a central hub for tracking all pending tasks and to-dos. Her
 - [ ]  Revisar reuniones programadas y realizar actas según sea necesario.
 - [ ]  Revisar backlog / lista de pendientes Keralty
 
+## Git Useful Commands
+
+```bash
+git switch -c fix/error-logging develop
+git checkout -b fix/error-logging develop
+git log --graph --oneline --decorate --all
+git merge --no-ff fix/error-logging
+git branch -d fix/error-logging
+git push origin --delete fix/error-logging
+```
+
 ---
 
 <details>
