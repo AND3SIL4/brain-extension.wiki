@@ -17,6 +17,7 @@ git log --graph --oneline --decorate --all
 git merge --no-ff fix/error-logging
 git branch -d fix/error-logging
 git push origin --delete fix/error-logging
+git clone --branch <nombre-del-tag> <URL-del-repositorio>
 ```
 
 ---
