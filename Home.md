@@ -6,6 +6,7 @@ This page serves as a central hub for tracking all pending tasks and to-dos. Her
 - [ ]  Diligenciar tiempos de Click-Up y Formulario de ocupación.
 - [ ]  Mensajes en herramientas como Teams, Slack, etc. Consolidación de actas de reuniones.
 - [ ]  Revisar reuniones programadas y realizar actas según sea necesario.
+- [ ]  Realizar Kata para entrenamiento.
 - [ ]  Revisar backlog / lista de pendientes
 
 ## Git Useful Commands
