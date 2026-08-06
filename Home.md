@@ -2,11 +2,11 @@
 
 This page serves as a central hub for tracking all pending tasks and to-dos. Here you will find a comprehensive overview of your personal responsibilities, deadlines, and ongoing projects, helping you stay organized and focused on your priorities.
 
+- [ ]  Realizar Kata para entrenamiento.
 - [ ]  Correos electrónicos (priorizar urgentes/importantes).
 - [ ]  Diligenciar tiempos de Click-Up y Formulario de ocupación.
 - [ ]  Mensajes en herramientas como Teams, Slack, etc. Consolidación de actas de reuniones.
 - [ ]  Revisar reuniones programadas y realizar actas según sea necesario.
-- [ ]  Realizar Kata para entrenamiento.
 - [ ]  Revisar backlog / lista de pendientes
 
 ## Git Useful Commands
